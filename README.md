@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="images/EduPilot_%20A%20Magical%20Study%20Journey.png"
+       alt="EDUPILOT"
+       width="100%">
+</p>
+
 # 🚀 EDUPILOT
 ### Small Steps, Big Dreams.
 
@@ -70,10 +76,6 @@ EDUPILOT is built around the belief that consistent progress matters — one foc
 
 💙 Thank you for taking an interest in EDUPILOT!
 
-<p align="center">
-  <img src="images/EduPilot_%20A%20Magical%20Study%20Journey.png"
-       alt="EDUPILOT"
-       width="100%">
-</p>
+
 
 # EDUPILOT COMING SOON.....
