@@ -1,1 +1,0 @@
-Android Studio و Android SDK لازم است. Node.js LTS را نصب کن و BUILD_ANDROID.bat را اجرا کن. در Android Studio پس از Gradle Sync از Build > Build Bundle(s) / APK(s) > Build APK(s) خروجی بگیر. این سورس ساخت است و APK آماده نیست.
