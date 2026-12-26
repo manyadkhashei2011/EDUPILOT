@@ -1,0 +1,2 @@
+EDUPILOT V22
+Two font choices only: current EDUPILOT font and Doran. Active navigation item uses Doran Bold when Doran is selected.

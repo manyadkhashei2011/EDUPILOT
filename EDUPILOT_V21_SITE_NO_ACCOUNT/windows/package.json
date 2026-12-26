@@ -1,0 +1,32 @@
+{
+  "name": "edupilot-desktop",
+  "version": "8.0.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.edupilot.desktop",
+    "productName": "EDUPILOT",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "renderer/**/*",
+      "../static/**/*",
+      "../index.html",
+      "../index.backend.html"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ]
+    }
+  }
+}
