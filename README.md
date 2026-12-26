@@ -69,3 +69,5 @@ EDUPILOT is built around the belief that consistent progress matters — one foc
 ---
 
 💙 Thank you for taking an interest in EDUPILOT!
+
+# EDUPILOT COMING SOON.....
