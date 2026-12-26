@@ -70,8 +70,6 @@ EDUPILOT is built around the belief that consistent progress matters — one foc
 
 💙 Thank you for taking an interest in EDUPILOT!
 
-<p align="center">
-  <img src="images/EduPilot_%20A_Magical_Study_Journey.png" width="100%">
-</p>
+![EDUPILOT](images/EduPilot_ A Magical Study Journey.png)
 
 # EDUPILOT COMING SOON.....
